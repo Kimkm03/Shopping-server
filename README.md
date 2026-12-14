@@ -48,6 +48,16 @@ src/main/java/com/shop/shopping
 └── handler          # 전역 예외 처리
 ```
 
+## 화면
+
+| 메인 | 스타일 코디 상세 (착용 상품 연결) |
+|---|---|
+| ![메인](docs/screens/Main.png) | ![스타일 코디 상세](docs/screens/stylecodidetail.png) |
+| **상품 상세** | **장바구니** |
+| ![상품 상세](docs/screens/product.png) | ![장바구니](docs/screens/Basket.png) |
+| **마이페이지** | **관리자** |
+| ![마이페이지](docs/screens/mypage.png) | ![관리자](docs/screens/Management.png) |
+
 ## 실행 방법
 
 1. MySQL에 DB를 만든다.
