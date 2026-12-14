@@ -48,6 +48,12 @@ src/main/java/com/shop/shopping
 └── handler          # 전역 예외 처리
 ```
 
+## ERD
+
+테이블 9개 (DB 설계는 지도 교수님과 팀이 함께 진행)
+
+![ERD](docs/erd.png)
+
 ## 화면
 
 | 메인 | 스타일 코디 상세 (착용 상품 연결) |
